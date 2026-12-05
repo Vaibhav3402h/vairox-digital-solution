@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VAIROX DIGITAL SOLUTIONS | Enterprise Cloud Software & Digital Automation</title>
+<meta name="description" content="Cloud software for schools, coaching institutes, gyms, solar companies, clinics and retail. Lucknow, Uttar Pradesh.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='8' fill='%230F172A'/%3E%3Cg fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 10l6 16 6-16M22 26V10h5a4.5 4.5 0 010 9h-5M26 19l4 7'/%3E%3C/g%3E%3C/svg%3E">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.383.0/dist/umd/lucide.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.0/dist/umd/supabase.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+body{font-family:Inter,system-ui,sans-serif;color:#0F172A;background:#fff;-webkit-font-smoothing:antialiased}
+.h{font-family:'Plus Jakarta Sans',Inter,sans-serif;letter-spacing:-.025em}
+.bd{border:1px solid #E2E8F0}
+.sh{box-shadow:0 1px 2px rgba(15,23,42,.05)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font-weight:600;font-size:.9rem;border-radius:8px;padding:.65rem 1.1rem;transition:background .15s,border-color .15s}
+.pri{background:#1D4ED8;color:#fff}.pri:hover{background:#1e40af}
+.drk{background:#0F172A;color:#fff}.drk:hover{background:#1e293b}
+.out{background:#fff;border:1px solid #CBD5E1;color:#0F172A}.out:hover{border-color:#0F172A}
+.inp{width:100%;border:1px solid #CBD5E1;border-radius:8px;padding:.6rem .75rem;font-size:.9rem;background:#fff}
+.inp:focus{outline:2px solid #1D4ED8;outline-offset:1px;border-color:#1D4ED8}
+a:focus-visible,button:focus-visible{outline:2px solid #1D4ED8;outline-offset:2px}
+.dots{background-image:radial-gradient(#CBD5E1 1px,transparent 1px);background-size:22px 22px}
+.tag{font-size:.72rem;font-weight:600;padding:.15rem .55rem;border-radius:99px}
+.tab[aria-selected=true]{background:#fff;box-shadow:0 1px 2px rgba(15,23,42,.12);color:#0F172A}
+.x{display:none!important}
+.lbl{font-size:.8rem;font-weight:500;color:#475569}
+.bar{height:6px;border-radius:3px;background:#E2E8F0}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <symbol id="vr" viewBox="0 0 36 36"><rect width="36" height="36" rx="8" fill="#0F172A"/><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 10l6 16 6-16"/><path d="M22 26V10h5a4.5 4.5 0 010 9h-5M26 19l4 7"/></g><circle cx="30" cy="8" r="2" fill="#3B82F6"/></symbol>
+</defs></svg>
+
+<header class="sticky top-0 z-40 backdrop-blur-md bg-white/90 border-b border-slate-200">
+ <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+  <a href="#top" class="flex items-center gap-2.5" aria-label="VAIROX Digital Solutions">
+   <svg width="38" height="38"><use href="#vr"/></svg>
+   <span class="leading-none"><span class="h font-extrabold text-lg tracking-tight block">VAIROX</span><span class="text-[10px] tracking-[.14em] text-slate-500 font-medium">DIGITAL SOLUTIONS</span></span>
+  </a>
+  <nav class="hidden md:flex gap-8 text-sm font-medium text-slate-600">
+   <a class="hover:text-slate-900" href="#solutions">Solutions</a><a class="hover:text-slate-900" href="#offer">Launch Offer</a><a class="hover:text-slate-900" href="#process">Process</a><a class="hover:text-slate-900" href="#contact">Contact</a>
+  </nav>
+  <div class="flex items-center gap-2">
+   <button class="openLogin btn out !py-2"><i data-lucide="log-in" class="w-4 h-4"></i><span class="hidden sm:inline">Client &amp; Admin Login</span></button>
+   <a href="#contact" class="btn drk !py-2 hidden sm:inline-flex">Schedule Free Demo</a>
+  </div>
+ </div>
+</header>
+
+<main id="top">
+<section class="dots border-b border-slate-200">
+ <div class="max-w-6xl mx-auto px-5 pt-20 pb-16 md:pt-28">
+  <p class="inline-flex items-center gap-2 bd bg-white rounded-full px-3.5 py-1.5 text-xs font-medium text-slate-600"><i data-lucide="badge-check" class="w-4 h-4 text-blue-700"></i>Govt. Registered MSME &bull; Serving Institutions &amp; Enterprises Across U.P.</p>
+  <h1 class="h text-4xl md:text-6xl font-extrabold tracking-tight text-slate-900 mt-6 max-w-3xl leading-[1.08]">Modern Cloud Software for Growing Institutions &amp; Businesses.</h1>
+  <p class="text-lg text-slate-600 max-w-2xl mt-5 leading-relaxed">Replace manual registers with automated QR attendance, instant WhatsApp parent/client alerts, digital billing, and custom branded web portals. Deployed in 24 hours with zero hardware cost.</p>
+  <div class="flex flex-wrap gap-3 mt-8">
+   <a href="#contact" class="btn pri">Book a 5-Minute Live Demo</a>
+   <a href="#offer" class="btn out">View &#8377;12,999 Launch Offer</a>
+  </div>
+  <dl class="mt-14 grid grid-cols-2 md:grid-cols-4 gap-px bg-slate-200 bd rounded-xl overflow-hidden sh">
+   <div class="bg-white p-5"><i data-lucide="clock" class="w-5 h-5 text-blue-700"></i><dt class="h font-bold mt-3">24-Hour Deployment</dt></div>
+   <div class="bg-white p-5"><i data-lucide="shield-check" class="w-5 h-5 text-blue-700"></i><dt class="h font-bold mt-3">7-Day Risk-Free Trial</dt></div>
+   <div class="bg-white p-5"><i data-lucide="file-spreadsheet" class="w-5 h-5 text-blue-700"></i><dt class="h font-bold mt-3">100% Excel Data Ownership</dt></div>
+   <div class="bg-white p-5"><i data-lucide="headset" class="w-5 h-5 text-blue-700"></i><dt class="h font-bold mt-3">Dedicated Local Support</dt></div>
+  </dl>
+ </div>
+</section>
+
+<section id="solutions" class="py-20 md:py-24 bg-slate-50 border-b border-slate-200">
+ <div class="max-w-6xl mx-auto px-5">
+  <h2 class="h text-3xl md:text-4xl font-extrabold tracking-tight max-w-xl">One platform for every kind of institution.</h2>
+  <p class="text-slate-600 mt-3 max-w-xl">Pick your industry and open a live preview before you decide.</p>
+  <div class="grid md:grid-cols-2 gap-5 mt-10">
+   <article class="bg-white bd rounded-xl p-6 sh"><div class="wire" data-w="school"></div>
+    <div class="flex items-center gap-2 mt-5"><i data-lucide="graduation-cap" class="w-5 h-5 text-blue-700"></i><h3 class="h font-bold text-lg">School &amp; Coaching ERP <span class="text-slate-500 font-semibold">CoachPro</span></h3></div>
+    <p class="text-sm text-slate-600 mt-2 leading-relaxed">Tamper-proof Gate QR staff attendance, Student/Parent Aadhaar KYC, automated WhatsApp absent alerts, and 1-click A4 PDF report cards.</p>
+    <a href="https://coach-pro-taupe.vercel.app" target="_blank" rel="noopener" class="inline-flex items-center gap-1 mt-4 text-sm font-semibold text-blue-700 hover:underline">Launch Live Preview <i data-lucide="arrow-up-right" class="w-4 h-4"></i></a></article>
+   <article class="bg-white bd rounded-xl p-6 sh"><div class="wire" data-w="gym"></div>
+    <div class="flex items-center gap-2 mt-5"><i data-lucide="dumbbell" class="w-5 h-5 text-blue-700"></i><h3 class="h font-bold text-lg">Gym &amp; Fitness Club Suite <span class="text-slate-500 font-semibold">GymPro</span></h3></div>
+    <p class="text-sm text-slate-600 mt-2 leading-relaxed">4-tier role login (Owner, Reception, Trainer, Member), QR gate check-in, automated membership expiry alerts, and workout/diet tracking.</p>
+    <a href="#contact" class="inline-flex items-center gap-1 mt-4 text-sm font-semibold text-blue-700 hover:underline">Request a Demo <i data-lucide="arrow-up-right" class="w-4 h-4"></i></a></article>
+   <article class="bg-white bd rounded-xl p-6 sh"><div class="wire" data-w="solar"></div>
+    <div class="flex items-center gap-2 mt-5"><i data-lucide="sun" class="w-5 h-5 text-blue-700"></i><h3 class="h font-bold text-lg">Solar &amp; EPC Management ERP <span class="text-slate-500 font-semibold">SolarERP</span></h3></div>
+    <p class="text-sm text-slate-600 mt-2 leading-relaxed">Public PM Surya Ghar subsidy calculator, instant customer quotation PDF, 6-stage installation tracker, and technician field app.</p>
+    <a href="https://somya-solar.vercel.app" target="_blank" rel="noopener" class="inline-flex items-center gap-1 mt-4 text-sm font-semibold text-blue-700 hover:underline">Launch Live Preview <i data-lucide="arrow-up-right" class="w-4 h-4"></i></a></article>
+   <article class="bg-white bd rounded-xl p-6 sh"><div class="wire" data-w="clinic"></div>
+    <div class="flex items-center gap-2 mt-5"><i data-lucide="stethoscope" class="w-5 h-5 text-blue-700"></i><h3 class="h font-bold text-lg">Clinic, Library &amp; Retail Systems</h3></div>
+    <p class="text-sm text-slate-600 mt-2 leading-relaxed">OPD token &amp; prescription slips, study library shift/seat allocation, and digital retail invoicing.</p>
+    <a href="#contact" class="inline-flex items-center gap-1 mt-4 text-sm font-semibold text-blue-700 hover:underline">Request a Demo <i data-lucide="arrow-up-right" class="w-4 h-4"></i></a></article>
+  </div>
+ </div>
+</section>
+
+<section id="offer" class="py-20 md:py-24 border-b border-slate-200">
+ <div class="max-w-6xl mx-auto px-5">
+  <h2 class="h text-3xl md:text-4xl font-extrabold tracking-tight">Special Launch Offer</h2>
+  <p class="text-slate-600 mt-3">Complete Setup, Cloud License &amp; Onboarding Included.</p>
+  <div class="grid md:grid-cols-5 gap-5 mt-10">
+   <div class="md:col-span-3 rounded-xl p-8 bg-slate-900 text-white sh">
+    <p class="text-sm font-medium text-blue-300">Launch Package</p>
+    <h3 class="h text-2xl font-bold mt-1">Complete Business Software &amp; Web Portal Suite</h3>
+    <p class="mt-5 flex items-baseline gap-3"><span class="h text-5xl font-extrabold">&#8377;12,999/-</span><s class="text-slate-400">&#8377;24,999</s></p>
+    <ul class="mt-6 grid sm:grid-cols-2 gap-3 text-sm text-slate-200">
+     <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 mt-0.5 text-blue-300 shrink-0"></i>Industry software of your choice</li>
+     <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 mt-0.5 text-blue-300 shrink-0"></i>Custom branded web portal</li>
+     <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 mt-0.5 text-blue-300 shrink-0"></i>Cloud license &amp; onboarding</li>
+     <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 mt-0.5 text-blue-300 shrink-0"></i>24-hour deployment</li>
+     <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 mt-0.5 text-blue-300 shrink-0"></i>7-day risk-free trial</li>
+     <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 mt-0.5 text-blue-300 shrink-0"></i>Local support in Lucknow</li>
+    </ul>
+    <div class="flex flex-wrap gap-3 mt-8">
+     <a href="tel:+919005889973" class="btn pri"><i data-lucide="phone" class="w-4 h-4"></i>Call +91 9005889973 to Claim Offer</a>
+     <a href="#contact" class="btn !bg-transparent border border-slate-600 text-white hover:!border-white">Request Callback</a>
+    </div>
+   </div>
+   <div class="md:col-span-2 rounded-xl p-8 bg-white bd sh">
+    <i data-lucide="building-2" class="w-6 h-6 text-blue-700"></i>
+    <h3 class="h text-xl font-bold mt-3">Custom Enterprise</h3>
+    <p class="text-sm text-slate-600 mt-2 leading-relaxed">Multi-branch institutions, custom workflows, integrations and dedicated training for your team.</p>
+    <a href="#contact" class="btn out mt-6">Talk to Us</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="process" class="py-20 md:py-24 bg-slate-50 border-b border-slate-200">
+ <div class="max-w-6xl mx-auto px-5">
+  <h2 class="h text-3xl md:text-4xl font-extrabold tracking-tight">From first call to go-live in a day.</h2>
+  <ol class="grid md:grid-cols-4 gap-5 mt-10">
+   <li class="bg-white bd rounded-xl p-5"><span class="h font-bold text-blue-700">1</span><h3 class="h font-bold mt-2">Call or message</h3><p class="text-sm text-slate-600 mt-1">Tell us your business type.</p></li>
+   <li class="bg-white bd rounded-xl p-5"><span class="h font-bold text-blue-700">2</span><h3 class="h font-bold mt-2">Live demo</h3><p class="text-sm text-slate-600 mt-1">A 5-minute walkthrough for your use-case.</p></li>
+   <li class="bg-white bd rounded-xl p-5"><span class="h font-bold text-blue-700">3</span><h3 class="h font-bold mt-2">Deployment</h3><p class="text-sm text-slate-600 mt-1">Branded and configured within 24 hours.</p></li>
+   <li class="bg-white bd rounded-xl p-5"><span class="h font-bold text-blue-700">4</span><h3 class="h font-bold mt-2">Risk-free trial</h3><p class="text-sm text-slate-600 mt-1">Use it for 7 days before you commit.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section id="contact" class="py-20 md:py-24">
+ <div class="max-w-6xl mx-auto px-5 grid md:grid-cols-2 gap-12">
+  <div>
+   <h2 class="h text-3xl md:text-4xl font-extrabold tracking-tight">Request a callback or demo.</h2>
+   <p class="text-slate-600 mt-3 max-w-md">Share your details and we will get back to you quickly.</p>
+   <ul class="mt-8 space-y-5 text-sm">
+    <li class="flex gap-3"><i data-lucide="phone" class="w-5 h-5 text-blue-700"></i><a href="tel:+919005889973" class="font-medium hover:underline">+91 9005889973</a></li>
+    <li class="flex gap-3"><i data-lucide="mail" class="w-5 h-5 text-blue-700"></i><a href="mailto:vaibhavpandey00741@gmail.com" class="font-medium hover:underline">vaibhavpandey00741@gmail.com</a></li>
+    <li class="flex gap-3"><i data-lucide="map-pin" class="w-5 h-5 text-blue-700"></i><span class="font-medium">Triveni Nagar / Sitapur Road, Lucknow, Uttar Pradesh</span></li>
+   </ul>
+  </div>
+  <form id="leadForm" class="bg-white bd rounded-xl p-6 sh grid gap-4" novalidate>
+   <label><span class="lbl">Full Name</span><input name="name" required maxlength="80" class="inp mt-1" autocomplete="name"></label>
+   <label><span class="lbl">Organization / Business Name</span><input name="business" required maxlength="120" class="inp mt-1"></label>
+   <div class="grid sm:grid-cols-2 gap-4">
+    <label><span class="lbl">Business Category</span><select name="category" required class="inp mt-1"><option value="">Select</option><option>School / Coaching</option><option>Gym / Fitness</option><option>Solar / EPC</option><option>Clinic</option><option>Library</option><option>Retail</option><option>Other</option></select></label>
+    <label><span class="lbl">City</span><input name="city" required maxlength="60" class="inp mt-1" value="Lucknow"></label>
+   </div>
+   <label><span class="lbl">Phone Number</span><input name="mobile" required inputmode="numeric" maxlength="10" placeholder="10-digit mobile" class="inp mt-1" autocomplete="tel-national"></label>
+   <p id="leadMsg" class="text-sm font-medium" role="status"></p>
+   <button class="btn pri" type="submit">Submit &amp; Open WhatsApp</button>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer class="bg-slate-900 text-slate-300 text-sm">
+ <div class="max-w-6xl mx-auto px-5 py-12 grid md:grid-cols-3 gap-8">
+  <div><div class="flex items-center gap-2.5 text-white"><svg width="34" height="34"><use href="#vr"/></svg><span class="h font-extrabold text-lg">VAIROX</span></div>
+   <p class="mt-3">Enterprise Cloud Software &amp; Digital Automation</p><p class="mt-1 text-slate-400">Govt. Registered MSME Enterprise &bull; Lucknow, U.P.</p></div>
+  <div class="space-y-1"><a class="block hover:text-white" href="tel:+919005889973">+91 9005889973</a><a class="block hover:text-white" href="mailto:vaibhavpandey00741@gmail.com">vaibhavpandey00741@gmail.com</a><span class="block">Triveni Nagar / Sitapur Road, Lucknow</span></div>
+  <div><button class="openLogin hover:text-white underline">Client &amp; Admin Login</button></div>
+ </div>
+</footer>
+
+<div class="md:hidden fixed bottom-4 right-4 z-40 flex gap-2 bd bg-white rounded-full p-1.5 shadow-lg">
+ <a href="tel:+919005889973" class="btn drk !rounded-full !px-4" aria-label="Call"><i data-lucide="phone" class="w-4 h-4"></i>Call</a>
+ <a href="https://wa.me/919005889973?text=Hi%20Vairox%2C%20I%20want%20a%20demo" target="_blank" rel="noopener" class="btn out !rounded-full !px-4" aria-label="WhatsApp"><i data-lucide="message-circle" class="w-4 h-4"></i>WhatsApp</a>
+</div>
+
+<!-- LOGIN -->
+<div id="modal" class="x fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto" role="dialog" aria-modal="true" aria-label="Sign in">
+ <div class="bg-white rounded-xl w-full max-w-md p-7 shadow-xl">
+  <div class="flex justify-between items-start">
+   <div><svg width="40" height="40"><use href="#vr"/></svg><h2 class="h text-xl font-extrabold mt-3">Sign in to VAIROX</h2></div>
+   <button id="closeModal" aria-label="Close" class="text-slate-500 hover:text-slate-900"><i data-lucide="x" class="w-5 h-5"></i></button>
+  </div>
+  <div class="grid grid-cols-3 gap-1 bg-slate-100 rounded-lg p-1 mt-5 text-xs font-semibold text-slate-500" role="tablist">
+   <button class="tab rounded-md py-2" data-t="client" role="tab">Client</button>
+   <button class="tab rounded-md py-2" data-t="admin" role="tab">Master Admin</button>
+   <button class="tab rounded-md py-2" data-t="team" role="tab">Team &amp; Demos</button>
+  </div>
+  <form id="loginForm" class="mt-5 grid gap-3" novalidate>
+   <p id="tabHelp" class="text-sm text-slate-600"></p>
+   <label><span class="lbl">Email</span><input id="lEmail" type="email" required class="inp mt-1" autocomplete="username"></label>
+   <label><span class="lbl">Password</span><input id="lPass" type="password" required class="inp mt-1" autocomplete="current-password"></label>
+   <p id="loginMsg" class="text-sm font-medium text-slate-900" role="alert"></p>
+   <button class="btn drk" type="submit">Sign in</button>
+  </form>
+  <div id="teamPane" class="x mt-5 grid gap-3">
+   <p class="text-sm text-slate-600">Open a live product preview during a client meeting.</p>
+   <a href="https://coach-pro-taupe.vercel.app" target="_blank" rel="noopener" class="btn out justify-between">School &amp; Coaching ERP <i data-lucide="arrow-up-right" class="w-4 h-4"></i></a>
+   <a href="https://somya-solar.vercel.app" target="_blank" rel="noopener" class="btn out justify-between">Solar &amp; EPC ERP <i data-lucide="arrow-up-right" class="w-4 h-4"></i></a>
+   <a href="tel:+919005889973" class="btn out justify-between">Call head office <i data-lucide="phone" class="w-4 h-4"></i></a>
+  </div>
+ </div>
+</div>
+
+<!-- Dashboards are rendered into this node ONLY after a verified session -->
+<div id="dash" class="x fixed inset-0 z-50 bg-slate-50 overflow-y-auto"></div>
+
+<script>
+/* ================= CONFIG ================= */
+const SUPABASE_URL = "PASTE_YOUR_SUPABASE_URL_HERE";
+const SUPABASE_ANON_KEY = "PASTE_YOUR_SUPABASE_ANON_KEY_HERE";
+const ADMIN_EMAIL = "vaibhavpandey00741@gmail.com";
+const WA = "919005889973";
+const BANK = {ac:"45152157147", ifsc:"SBIN0006148", upi:"future.leiutinent@okicici"};
+
+/* ====== SQL: run once in Supabase SQL Editor ======
+create table vairox_leads(id bigint generated always as identity primary key, created_at timestamptz default now(),
+ name text, business text, category text, city text, mobile text, status text default 'New');
+create table vairox_clients(id bigint generated always as identity primary key, created_at timestamptz default now(),
+ client_name text, business_name text, email text unique, phone text, plan_name text default 'Complete Setup & Cloud License',
+ plan_amount numeric, valid_till date, status text default 'active', renewal_requested boolean default false, utr_number text);
+alter table vairox_leads enable row level security; alter table vairox_clients enable row level security;
+create function is_admin() returns boolean language sql stable as
+ $$ select coalesce(auth.jwt()->>'email','')='vaibhavpandey00741@gmail.com' $$;
+create policy lead_insert on vairox_leads for insert to anon, authenticated with check (length(name)<=80 and length(mobile)=10);
+create policy lead_admin on vairox_leads for all to authenticated using (is_admin()) with check (is_admin());
+create policy cl_admin on vairox_clients for all to authenticated using (is_admin()) with check (is_admin());
+create policy cl_self on vairox_clients for select to authenticated using (email = auth.jwt()->>'email');
+create function request_renewal(p_utr text) returns void language sql security definer set search_path=public as
+ $$ update vairox_clients set renewal_requested=true, utr_number=left(p_utr,30) where email=auth.jwt()->>'email' $$;
+revoke all on function request_renewal(text) from public; grant execute on function request_renewal(text) to authenticated;
+-- Auth settings: disable public sign-ups. Create client logins in Authentication > Users.
+==================================================== */
+
+const DEMO = SUPABASE_URL.startsWith("PASTE") || SUPABASE_ANON_KEY.startsWith("PASTE");
+const sb = DEMO ? null : supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const today = () => new Date().toISOString().slice(0,10);
+const addDays = (d,n) => { const x = new Date(d); x.setDate(x.getDate()+n); return x.toISOString().slice(0,10); };
+const icons = () => lucide.createIcons({attrs:{"stroke-width":1.5}});
+const fmt = d => new Date(d).toLocaleDateString("en-IN",{day:"2-digit",month:"short",year:"numeric"});
+
+/* ---- wireframe previews ---- */
+const W = {school:[70,90,55,80],gym:[60,85,45,75],solar:[80,50,90,65],clinic:[55,75,85,60]};
+document.querySelectorAll(".wire").forEach(el => {
+  const w = W[el.dataset.w];
+  el.innerHTML = `<div class="bg-slate-50 bd rounded-lg p-3"><div class="flex gap-1.5"><i class="w-2 h-2 rounded-full bg-slate-300"></i><i class="w-2 h-2 rounded-full bg-slate-300"></i><i class="w-2 h-2 rounded-full bg-slate-300"></i></div>
+  <div class="grid grid-cols-3 gap-2 mt-3"><div class="col-span-2 space-y-2">${w.map(x=>`<div class="bar" style="width:${x}%"></div>`).join("")}</div><div class="rounded-md bg-blue-700/10 bd flex items-center justify-center h-16"><div class="w-6 h-6 rounded-sm bg-blue-700/70"></div></div></div></div>`;
+});
+
+/* ---- data layer ---- */
+const mem = { leads:[{id:1,name:"Sample Lead",business:"Sample Public School",category:"School / Coaching",city:"Lucknow",mobile:"9000000000",status:"New"}],
+ clients:[{id:1,client_name:"Sample Owner",business_name:"Sample Fitness Club",email:"demo@client.in",phone:"9000000001",plan_name:"Complete Setup & Cloud License",plan_amount:12999,valid_till:addDays(today(),9),status:"active",renewal_requested:false,utr_number:null}] };
+const api = {
+ async addLead(l){ if(DEMO){ mem.leads.unshift({id:Date.now(),status:"New",...l}); return; } const {error}=await sb.from("vairox_leads").insert(l); if(error) throw error; },
+ async leads(){ if(DEMO) return mem.leads; const {data,error}=await sb.from("vairox_leads").select("*").order("created_at",{ascending:false}); if(error) throw error; return data; },
+ async setLead(id,status){ if(DEMO){ mem.leads.find(x=>x.id==id).status=status; return; } const {error}=await sb.from("vairox_leads").update({status}).eq("id",id); if(error) throw error; },
+ async clients(){ if(DEMO) return mem.clients; const {data,error}=await sb.from("vairox_clients").select("*").order("created_at",{ascending:false}); if(error) throw error; return data; },
+ async addClient(c){ if(DEMO){ mem.clients.unshift({id:Date.now(),status:"active",renewal_requested:false,utr_number:null,plan_name:"Complete Setup & Cloud License",...c}); return; } const {error}=await sb.from("vairox_clients").insert(c); if(error) throw error; },
+ async patch(id,p){ if(DEMO){ Object.assign(mem.clients.find(x=>x.id==id),p); return; } const {error}=await sb.from("vairox_clients").update(p).eq("id",id); if(error) throw error; },
+ async mine(email){ if(DEMO) return mem.clients[0]; const {data,error}=await sb.from("vairox_clients").select("*").eq("email",email).maybeSingle(); if(error) throw error; return data; },
+ async renew(utr){ if(DEMO){ Object.assign(mem.clients[0],{renewal_requested:true,utr_number:utr}); return; } const {error}=await sb.rpc("request_renewal",{p_utr:utr}); if(error) throw error; }
+};
+
+/* ---- lead form ---- */
+$("#leadForm").addEventListener("submit", async e => {
+  e.preventDefault();
+  const f = Object.fromEntries(new FormData(e.target)), m = $("#leadMsg");
+  for (const k in f) f[k] = f[k].trim();
+  m.className = "text-sm font-medium text-slate-900";
+  if (!f.name || !f.business || !f.category || !f.city) { m.textContent = "Please complete every field."; return; }
+  if (!/^[6-9]\d{9}$/.test(f.mobile)) { m.textContent = "Enter a valid 10-digit mobile number."; return; }
+  const w = window.open("", "_blank");
+  try { await api.addLead(f); m.className = "text-sm font-medium text-blue-700"; m.textContent = "Request saved. Opening WhatsApp."; e.target.reset(); }
+  catch (er) { m.textContent = "Could not save online. Your WhatsApp message is ready."; }
+  const url = `https://wa.me/${WA}?text=${encodeURIComponent(`Namaste Vairox, I would like a demo.\nName: ${f.name}\nOrganization: ${f.business}\nCategory: ${f.category}\nCity: ${f.city}\nPhone: ${f.mobile}`)}`;
+  if (w) w.location = url; else location.href = url;
+});
+
+/* ---- login ---- */
+const HELP = { client:"Sign in to view your plan and renew.", admin:"Restricted to the Vairox master administrator.", team:"" };
+let tab = "client";
+function setTab(t){
+  tab = t;
+  document.querySelectorAll(".tab").forEach(b => b.setAttribute("aria-selected", b.dataset.t === t));
+  $("#loginForm").classList.toggle("x", t === "team"); $("#teamPane").classList.toggle("x", t !== "team");
+  $("#tabHelp").textContent = HELP[t]; $("#loginMsg").textContent = "";
+  $("#lEmail").value = t === "admin" ? ADMIN_EMAIL : "";
+}
+document.querySelectorAll(".openLogin").forEach(b => b.addEventListener("click", () => { $("#modal").classList.remove("x"); setTab(tab); }));
+$("#closeModal").addEventListener("click", () => $("#modal").classList.add("x"));
+document.addEventListener("keydown", e => { if (e.key === "Escape") $("#modal").classList.add("x"); });
+document.querySelectorAll(".tab").forEach(b => b.addEventListener("click", () => setTab(b.dataset.t)));
+
+$("#loginForm").addEventListener("submit", async e => {
+  e.preventDefault();
+  const email = $("#lEmail").value.trim().toLowerCase(), pass = $("#lPass").value, msg = $("#loginMsg");
+  msg.textContent = "";
+  if (!email || !pass) { msg.textContent = "Enter your email and password."; return; }
+  if (tab === "admin" && email !== ADMIN_EMAIL) { msg.textContent = "This sign-in is restricted to the master administrator."; return; }
+  let user;
+  if (DEMO) user = { email };
+  else {
+    const { error } = await sb.auth.signInWithPassword({ email, password: pass });
+    if (error) { msg.textContent = "Incorrect email or password."; return; }
+    const { data } = await sb.auth.getUser();           // server-verified identity
+    user = data && data.user;
+    if (!user) { msg.textContent = "Could not verify your session."; return; }
+  }
+  const isAdmin = (user.email || "").toLowerCase() === ADMIN_EMAIL;
+  if ((tab === "admin") !== isAdmin) { if (!DEMO) await sb.auth.signOut(); msg.textContent = tab === "admin" ? "This account is not authorised for the admin console." : "Admin accounts must use the Master Admin tab."; return; }
+  $("#lPass").value = ""; $("#modal").classList.add("x");
+  openDash(isAdmin, user);
+});
+
+/* ---- dashboards ---- */
+const shell = (title, body) => `<div class="max-w-6xl mx-auto px-5 py-6">
+ <div class="flex items-center justify-between bg-white bd rounded-xl p-3 sh"><div class="flex items-center gap-2.5"><svg width="32" height="32"><use href="#vr"/></svg><b class="h">${title}</b>${DEMO ? '<span class="tag bg-slate-100 text-slate-600">Demo mode</span>' : ''}</div>
+ <button id="logout" class="btn out !py-2">Sign out</button></div>${body}</div>`;
+const badge = c => {
+  if (c.status === "suspended") return ['Suspended','bg-slate-100 text-slate-600'];
+  const d = Math.ceil((new Date(c.valid_till) - new Date(today())) / 864e5);
+  if (d < 0) return ['Expired','bg-slate-100 text-slate-600'];
+  if (d <= 15) return [`Expiring Soon (${d}d)`,'bg-slate-900 text-white'];
+  return ['Active','bg-blue-50 text-blue-800'];
+};
+const wa = (p,t) => `https://wa.me/91${String(p).replace(/\D/g,"").slice(-10)}?text=${encodeURIComponent(t)}`;
+const card = "bg-white bd rounded-xl p-6 sh mt-5";
+
+async function openDash(isAdmin, user){
+  const el = $("#dash"); el.classList.remove("x"); document.body.style.overflow = "hidden";
+  try { isAdmin ? await adminView(el) : await clientView(el, user); }
+  catch (er) { el.innerHTML = shell("Error", `<p class="${card} text-sm">Could not load data: ${esc(er.message)}</p>`); }
+  $("#logout").onclick = async () => { if (!DEMO) await sb.auth.signOut(); el.classList.add("x"); el.innerHTML = ""; el.onclick = null; document.body.style.overflow = ""; };
+  icons();
+}
+
+async function clientView(el, user){
+  const c = await api.mine(user.email);
+  if (!c) { el.innerHTML = shell("My Plans", `<p class="${card} text-sm">No plan is linked to ${esc(user.email)}. Call <a class="underline" href="tel:+919005889973">+91 9005889973</a>.</p>`); return; }
+  const [bt,bc] = badge(c);
+  el.innerHTML = shell("My Plans & Renewal", `
+  <section class="${card}"><p class="lbl">Business</p><h2 class="h text-2xl font-extrabold">${esc(c.business_name)}</h2>
+   <div class="grid sm:grid-cols-3 gap-4 mt-4 text-sm"><div><p class="lbl">Plan</p><b>${esc(c.plan_name)}</b></div><div><p class="lbl">Status</p><span class="tag ${bc}">${bt}</span></div><div><p class="lbl">Valid until</p><b>${fmt(c.valid_till)}</b></div></div></section>
+  <section class="${card}"><h3 class="h text-lg font-bold">Renew membership</h3>
+   <div class="mt-3 bg-slate-50 bd rounded-lg p-4 text-sm leading-7"><b>State Bank of India</b><br>Account: <b>${BANK.ac}</b><br>IFSC: <b>${BANK.ifsc}</b><br>UPI: <b>${BANK.upi}</b></div>
+   ${c.renewal_requested ? `<p class="mt-4 text-sm"><span class="tag bg-blue-50 text-blue-800">Pending approval</span> UTR ${esc(c.utr_number)} submitted.</p>` : `
+   <form id="renewForm" class="mt-4 flex flex-col sm:flex-row gap-2"><input id="utr" class="inp" required maxlength="30" placeholder="Payment UTR / Reference Number" aria-label="UTR number"><button class="btn pri whitespace-nowrap" type="submit">Submit Renewal Confirmation</button></form><p id="rMsg" class="text-sm font-medium mt-2"></p>`}</section>`);
+  const f = $("#renewForm");
+  if (f) f.onsubmit = async e => {
+    e.preventDefault(); const utr = $("#utr").value.trim();
+    if (!/^[A-Za-z0-9]{8,30}$/.test(utr)) { $("#rMsg").textContent = "Enter a valid UTR (8 to 30 letters or digits)."; return; }
+    try { await api.renew(utr); } catch (er) { $("#rMsg").textContent = "Could not submit: " + er.message; return; }
+    window.open(`https://wa.me/${WA}?text=${encodeURIComponent(`Renewal confirmation\nBusiness: ${c.business_name}\nEmail: ${c.email}\nUTR: ${utr}`)}`, "_blank");
+    await clientView(el, user); icons();
+  };
+}
+
+async function adminView(el){
+  const [leads, clients] = await Promise.all([api.leads(), api.clients()]);
+  const active = clients.filter(c => c.status !== "suspended" && new Date(c.valid_till) >= new Date(today())).length;
+  const pending = clients.filter(c => c.renewal_requested).length;
+  const kpi = (l,v) => `<div class="bg-white p-5"><p class="lbl">${l}</p><p class="h text-3xl font-extrabold mt-1">${v}</p></div>`;
+  const th = "text-left lbl font-medium py-2 pr-4";
+  el.innerHTML = shell("Master Admin Console", `
+  <div class="grid grid-cols-3 gap-px bg-slate-200 bd rounded-xl overflow-hidden mt-5 sh">${kpi("Active clients",active)}${kpi("Pending renewals",pending)}${kpi("Website leads",leads.length)}</div>
+  <section class="${card}"><h3 class="h text-lg font-bold">Add client account</h3>
+   <form id="addClient" class="grid sm:grid-cols-3 gap-3 mt-4">
+    <input name="client_name" required placeholder="Client name" class="inp"><input name="business_name" required placeholder="Business name" class="inp"><input name="email" type="email" required placeholder="Email" class="inp">
+    <input name="phone" required placeholder="Phone" class="inp"><input name="plan_amount" type="number" min="0" required value="12999" class="inp" aria-label="Plan amount"><input name="days" type="number" min="1" required value="365" class="inp" aria-label="Validity days">
+    <button class="btn drk sm:col-span-3" type="submit">Add client</button></form>
+   <p class="text-xs text-slate-500 mt-2">Also create the same email under Supabase Authentication &gt; Users so the client can sign in.</p></section>
+  <section class="${card}"><h3 class="h text-lg font-bold">Client subscriptions</h3><div class="overflow-x-auto mt-3">
+   <table class="w-full text-sm"><thead><tr class="border-b border-slate-200"><th class="${th}">Business</th><th class="${th}">Amount</th><th class="${th}">Valid until</th><th class="${th}">Status</th><th class="${th}">UTR</th><th class="${th}">Actions</th></tr></thead><tbody>
+   ${clients.map(c => { const [t,cl]=badge(c); return `<tr class="border-b border-slate-100 align-top"><td class="py-3 pr-4"><b>${esc(c.business_name)}</b><br><span class="text-slate-500">${esc(c.client_name)} &bull; ${esc(c.email)}</span></td>
+    <td class="pr-4">&#8377;${esc(c.plan_amount)}</td><td class="pr-4 whitespace-nowrap">${fmt(c.valid_till)}</td><td class="pr-4"><span class="tag ${cl}">${t}</span></td>
+    <td class="pr-4">${c.renewal_requested ? `<span class="tag bg-blue-700 text-white">${esc(c.utr_number)}</span>` : '<span class="text-slate-400">None</span>'}</td>
+    <td><div class="flex flex-wrap gap-2"><button class="btn pri !py-1.5 !px-3" data-act="renew" data-id="${c.id}">Approve &amp; Extend (+365 Days)</button>
+    <button class="btn out !py-1.5 !px-3" data-act="${c.status==='suspended'?'unlock':'lock'}" data-id="${c.id}">${c.status==='suspended'?'Reactivate':'Suspend'}</button></div></td></tr>`; }).join("") || `<tr><td class="py-4 text-slate-500" colspan="6">No clients yet.</td></tr>`}
+   </tbody></table></div></section>
+  <section class="${card} mb-10"><h3 class="h text-lg font-bold">Incoming leads</h3><div class="overflow-x-auto mt-3">
+   <table class="w-full text-sm"><thead><tr class="border-b border-slate-200"><th class="${th}">Lead</th><th class="${th}">Category</th><th class="${th}">Phone</th><th class="${th}">Status</th><th class="${th}"></th></tr></thead><tbody>
+   ${leads.map(l => `<tr class="border-b border-slate-100"><td class="py-3 pr-4"><b>${esc(l.business)}</b><br><span class="text-slate-500">${esc(l.name)} &bull; ${esc(l.city)}</span></td><td class="pr-4">${esc(l.category)}</td><td class="pr-4">${esc(l.mobile)}</td>
+    <td class="pr-4"><select class="inp !w-auto !py-1.5" data-lead="${l.id}" aria-label="Lead status">${["New","Contacted","Demo Scheduled","Closed"].map(s=>`<option ${s===l.status?"selected":""}>${s}</option>`).join("")}</select></td>
+    <td><a class="btn out !py-1.5 !px-3" target="_blank" rel="noopener" href="${wa(l.mobile,`Namaste ${l.name}, this is Vairox Digital Solutions regarding your demo request for ${l.business}.`)}">Open WhatsApp</a></td></tr>`).join("") || `<tr><td class="py-4 text-slate-500" colspan="5">No leads yet.</td></tr>`}
+   </tbody></table></div></section>`);
+  const again = async () => { await adminView(el); $("#logout").onclick = async () => { if (!DEMO) await sb.auth.signOut(); el.classList.add("x"); el.innerHTML=""; el.onclick=null; document.body.style.overflow=""; }; icons(); };
+  el.onclick = async e => {
+    const b = e.target.closest("[data-act]"); if (!b) return;
+    const id = b.dataset.id, c = clients.find(x => x.id == id);
+    try {
+      if (b.dataset.act === "renew") { const base = new Date(c.valid_till) > new Date(today()) ? c.valid_till : today(); await api.patch(id,{valid_till:addDays(base,365),renewal_requested:false,utr_number:null,status:"active"}); }
+      if (b.dataset.act === "lock") await api.patch(id,{status:"suspended"});
+      if (b.dataset.act === "unlock") await api.patch(id,{status:"active"});
+      await again();
+    } catch (er) { alert("Action failed: " + er.message); }
+  };
+  el.onchange = async e => { const s = e.target.closest("[data-lead]"); if (!s) return; try { await api.setLead(s.dataset.lead, s.value); } catch (er) { alert("Update failed: " + er.message); } };
+  $("#addClient").onsubmit = async e => {
+    e.preventDefault(); const f = Object.fromEntries(new FormData(e.target));
+    try { await api.addClient({client_name:f.client_name.trim(),business_name:f.business_name.trim(),email:f.email.trim().toLowerCase(),phone:f.phone.trim(),plan_amount:+f.plan_amount,valid_till:addDays(today(),+f.days)}); await again(); }
+    catch (er) { alert("Could not add client: " + er.message); }
+  };
+}
+
+/* ---- restore verified session ---- */
+(async () => {
+  icons();
+  if (DEMO) return;
+  const { data } = await sb.auth.getUser();
+  if (data && data.user) openDash((data.user.email || "").toLowerCase() === ADMIN_EMAIL, data.user);
+})();
+</script>
+</body>
+</html>
